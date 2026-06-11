@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Pixel art cloud and sun">
+  <rect x="3" y="3" width="194" height="144" fill="#FFF7D6" stroke="#1A1606" stroke-width="4"/>
+  <!-- sun -->
+  <rect x="150" y="22" width="26" height="26" fill="#FFC91C" stroke="#1A1606" stroke-width="3"/>
+  <rect x="140" y="31" width="8" height="8" fill="#FFC91C"/>
+  <rect x="178" y="31" width="8" height="8" fill="#FFC91C"/>
+  <rect x="159" y="12" width="8" height="8" fill="#FFC91C"/>
+  <rect x="159" y="50" width="8" height="8" fill="#FFC91C"/>
+  <!-- small gold cloud (back) -->
+  <g transform="translate(92,44)">
+    <path d="M16 96 V80 H40 V72 H72 V80 H96 V96 Z" fill="#E0A700" stroke="#1A1606" stroke-width="3" stroke-linejoin="miter"/>
+  </g>
+  <!-- big white cloud (front) -->
+  <g transform="translate(0,22)">
+    <path d="M16 96 V72 H32 V64 H48 V56 H56 V48 H88 V56 H96 V64 H112 V56 H120 V64 H136 V72 H144 V96 Z"
+          fill="#FFFFFF" stroke="#1A1606" stroke-width="4" stroke-linejoin="miter"/>
+    <rect x="40" y="64" width="10" height="10" fill="#FFE680"/>
+    <rect x="56" y="56" width="10" height="10" fill="#FFE680"/>
+  </g>
+</svg>

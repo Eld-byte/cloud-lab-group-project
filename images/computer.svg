@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Pixel art computer uploading to the cloud">
+  <rect x="3" y="3" width="194" height="144" fill="#FFF7D6" stroke="#1A1606" stroke-width="4"/>
+  <!-- monitor body -->
+  <rect x="34" y="20" width="132" height="86" fill="#FFFFFF" stroke="#1A1606" stroke-width="4"/>
+  <!-- screen -->
+  <rect x="42" y="28" width="116" height="70" fill="#FFE680" stroke="#1A1606" stroke-width="3"/>
+  <!-- title bar -->
+  <rect x="42" y="28" width="116" height="12" fill="#1A1606"/>
+  <rect x="48" y="31" width="6" height="6" fill="#FFC91C"/>
+  <rect x="58" y="31" width="6" height="6" fill="#FFFFFF"/>
+  <!-- upload arrow -->
+  <rect x="93" y="52" width="10" height="16" fill="#E0A700" stroke="#1A1606" stroke-width="2"/>
+  <path d="M86 56 L98 44 L110 56 Z" fill="#E0A700" stroke="#1A1606" stroke-width="2" stroke-linejoin="miter"/>
+  <!-- cloud target -->
+  <path d="M70 92 V82 H82 V76 H106 V82 H118 V92 Z" fill="#FFFFFF" stroke="#1A1606" stroke-width="3" stroke-linejoin="miter"/>
+  <!-- stand + base -->
+  <rect x="92" y="106" width="16" height="14" fill="#FFFFFF" stroke="#1A1606" stroke-width="4"/>
+  <rect x="66" y="120" width="68" height="10" fill="#1A1606"/>
+</svg>

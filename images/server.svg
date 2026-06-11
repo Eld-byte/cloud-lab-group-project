@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Pixel art server rack">
+  <rect x="3" y="3" width="194" height="144" fill="#FFF7D6" stroke="#1A1606" stroke-width="4"/>
+  <!-- rack frame -->
+  <rect x="54" y="16" width="92" height="120" fill="#FFFFFF" stroke="#1A1606" stroke-width="4"/>
+  <!-- units -->
+  <g stroke="#1A1606" stroke-width="3">
+    <rect x="62" y="24" width="76" height="22" fill="#FFE680"/>
+    <rect x="62" y="52" width="76" height="22" fill="#FFFFFF"/>
+    <rect x="62" y="80" width="76" height="22" fill="#FFE680"/>
+    <rect x="62" y="108" width="76" height="22" fill="#FFFFFF"/>
+  </g>
+  <!-- status LEDs -->
+  <g stroke="#1A1606" stroke-width="2">
+    <rect x="70" y="31" width="8" height="8" fill="#E0A700"/>
+    <rect x="70" y="59" width="8" height="8" fill="#E0A700"/>
+    <rect x="70" y="87" width="8" height="8" fill="#E0A700"/>
+    <rect x="70" y="115" width="8" height="8" fill="#E0A700"/>
+  </g>
+  <!-- vents -->
+  <g fill="#1A1606">
+    <rect x="110" y="31" width="20" height="3"/><rect x="110" y="37" width="20" height="3"/>
+    <rect x="110" y="59" width="20" height="3"/><rect x="110" y="65" width="20" height="3"/>
+    <rect x="110" y="87" width="20" height="3"/><rect x="110" y="93" width="20" height="3"/>
+    <rect x="110" y="115" width="20" height="3"/><rect x="110" y="121" width="20" height="3"/>
+  </g>
+</svg>

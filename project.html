@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>document.documentElement.classList.add('js');</script>
+  <title>Project · Group 18 · Cloud Computing</title>
+  <meta name="description" content="The Group 18 project — our static Cloud Computing website, the topics we covered, and how we built it with HTML, CSS and JavaScript.">
+  <link rel="icon" href="images/badge.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&family=Press+Start+2P&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a class="brand" href="index.html">
+        <img src="images/badge.svg" alt="Group 18 cloud badge">
+        <span><span class="brand__name">GROUP 18</span><span class="brand__tag">Cloud Computing</span></span>
+      </a>
+      <ul class="nav__links">
+        <li><a data-nav="index.html" href="index.html">Home</a></li>
+        <li><a data-nav="about.html" href="about.html">About</a></li>
+        <li><a data-nav="members.html" href="members.html">Members</a></li>
+        <li><a data-nav="project.html" href="project.html">Project</a></li>
+        <li><a data-nav="contact.html" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav__cta">
+        <a class="btn btn--primary" href="contact.html">Contact</a>
+        <button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+  <div class="drawer">
+    <a data-nav="index.html" href="index.html">Home</a>
+    <a data-nav="about.html" href="about.html">About</a>
+    <a data-nav="members.html" href="members.html">Members</a>
+    <a data-nav="project.html" href="project.html">Project</a>
+    <a data-nav="contact.html" href="contact.html">Contact</a>
+  </div>
+
+  <!-- ===== PAGE HEAD ===== -->
+  <header class="page-head">
+    <div class="wrap">
+      <p class="crumb reveal"><a href="index.html">Home</a> / Project</p>
+      <h1 class="reveal">The project</h1>
+      <p class="lead reveal">Our Cloud Computing assignment — a static website, and what we learned building it.</p>
+    </div>
+  </header>
+
+  <!-- ===== OVERVIEW ===== -->
+  <section class="band band--white">
+    <div class="wrap split">
+      <div class="split--text reveal left">
+        <span class="eyebrow">Overview</span>
+        <h2 style="margin:1.1rem 0 1rem">What we made.</h2>
+        <div class="prose">
+          <p>This website <em>is</em> the project. For our Cloud Computing course we were asked to design and build a small static site that introduces our group and presents our work.</p>
+          <p>It runs entirely in the browser — no server needed — which is exactly the kind of thing you can drop onto cloud hosting and share with a link.</p>
+        </div>
+      </div>
+      <div class="reveal right">
+        <span class="frame tilt"><img src="images/computer.svg" alt="Pixel art computer uploading to the cloud"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY (3 images) ===== -->
+  <section class="band band--soft">
+    <div class="wrap">
+      <div class="section-head t-center reveal">
+        <span class="eyebrow">In pictures</span>
+        <h2>Cloud computing, in pixels</h2>
+        <p class="lead">Three little scenes that sum up what the cloud actually is.</p>
+      </div>
+      <div class="gallery">
+        <figure class="reveal">
+          <img src="images/cloud.svg" alt="Pixel art cloud and sun">
+          <figcaption><b>The cloud</b><span>Apps and data that live online, not on one machine.</span></figcaption>
+        </figure>
+        <figure class="reveal" data-delay="100">
+          <img src="images/server.svg" alt="Pixel art server rack">
+          <figcaption><b>Servers</b><span>Racks of computers that store and run it all, on demand.</span></figcaption>
+        </figure>
+        <figure class="reveal" data-delay="200">
+          <img src="images/computer.svg" alt="Pixel art computer uploading to the cloud">
+          <figcaption><b>Access anywhere</b><span>Upload, sync and reach your files from any device.</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHAT WE EXPLORED ===== -->
+  <section class="band band--white">
+    <div class="wrap split">
+      <div class="split--text reveal left">
+        <span class="eyebrow">From the course</span>
+        <h2 style="margin:1.1rem 0 1rem">What we explored.</h2>
+        <p class="prose">A few of the cloud computing ideas we covered along the way:</p>
+        <ul class="ticks">
+          <li>Service models — IaaS, PaaS and SaaS</li>
+          <li>Major providers — AWS, Microsoft Azure and Google Cloud</li>
+          <li>Storage, databases and backups in the cloud</li>
+          <li>Hosting and deploying a website online</li>
+        </ul>
+      </div>
+      <div class="reveal right">
+        <span class="frame tilt-r"><img src="images/server.svg" alt="Pixel art server rack"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW WE BUILT IT ===== -->
+  <section class="band band--soft">
+    <div class="wrap">
+      <div class="section-head t-center reveal">
+        <span class="eyebrow">Behind the build</span>
+        <h2>How we built the site</h2>
+        <p class="lead">Five clear steps, from blank file to finished pages.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><div class="step__n">01</div><div><h3>Plan</h3><p>We agreed the five pages, divided the roles, and settled on a flat, yellow, pixel style.</p></div></div>
+        <div class="step reveal" data-delay="70"><div class="step__n">02</div><div><h3>Structure</h3><p>We wrote clean, semantic HTML for every page — headings, sections, navigation and images.</p></div></div>
+        <div class="step reveal" data-delay="140"><div class="step__n">03</div><div><h3>Style</h3><p>One shared CSS file handles the colours, layout, the retro frames and the mobile view.</p></div></div>
+        <div class="step reveal" data-delay="210"><div class="step__n">04</div><div><h3>Interactivity</h3><p>JavaScript powers the menu, the scroll animations, the counters and the contact form.</p></div></div>
+        <div class="step reveal" data-delay="280"><div class="step__n">05</div><div><h3>Review &amp; host</h3><p>We tested every page and link on phone and desktop, ready to push to GitHub and host online.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="band band--yellow">
+    <div class="wrap cta reveal">
+      <span class="eyebrow" style="background:var(--white)">Say hello</span>
+      <h2>Got feedback for us?</h2>
+      <p class="lead" style="margin:0 auto 1.8rem">We'd love to hear what you think of the project.</p>
+      <a class="btn btn--ink btn--lg" href="contact.html">Contact Group 18
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html"><img src="images/badge.svg" alt="Group 18 cloud badge"><span class="brand__name">GROUP 18</span></a>
+          <p>A static group website built with HTML, CSS and JavaScript for our Cloud Computing course.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="members.html">Members</a></li>
+            <li><a href="project.html">Project</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>The Team</h4>
+          <ul>
+            <li>Shantel Odai-Fio Afoley-Lord</li>
+            <li>Eldwin Asante Kwame Exom</li>
+            <li>Joel Kwevi Delal</li>
+            <li>Angelo Agboka Sena</li>
+            <li>Edward Ngyenu</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Course</h4>
+          <ul>
+            <li>Cloud Computing</li>
+            <li>Leader · Shantel Afoley-Lord</li>
+            <li>Repo · Eldwin Asante Kwame Exom</li>
+            <li>HTML · CSS · JavaScript</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; <span id="year">2026</span> <b>GROUP 18</b> · Built with HTML, CSS &amp; JavaScript</span>
+        <span>Cloud Computing · Static website project</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

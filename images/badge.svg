@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 38 148 66" role="img" aria-label="Pixel cloud badge">
+  <path d="M16 96 V72 H32 V64 H48 V56 H56 V48 H88 V56 H96 V64 H112 V56 H120 V64 H136 V72 H144 V96 Z"
+        fill="#FFC91C" stroke="#1A1606" stroke-width="6" stroke-linejoin="miter"/>
+  <rect x="56" y="58" width="10" height="10" fill="#FFFFFF"/>
+  <rect x="72" y="58" width="10" height="10" fill="#FFFFFF"/>
+</svg>

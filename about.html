@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>document.documentElement.classList.add('js');</script>
+  <title>About · Group 18 · Cloud Computing</title>
+  <meta name="description" content="About Group 18 — who we are, the Cloud Computing course, and how we built this static website with HTML, CSS and JavaScript.">
+  <link rel="icon" href="images/badge.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&family=Press+Start+2P&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a class="brand" href="index.html">
+        <img src="images/badge.svg" alt="Group 18 cloud badge">
+        <span><span class="brand__name">GROUP 18</span><span class="brand__tag">Cloud Computing</span></span>
+      </a>
+      <ul class="nav__links">
+        <li><a data-nav="index.html" href="index.html">Home</a></li>
+        <li><a data-nav="about.html" href="about.html">About</a></li>
+        <li><a data-nav="members.html" href="members.html">Members</a></li>
+        <li><a data-nav="project.html" href="project.html">Project</a></li>
+        <li><a data-nav="contact.html" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav__cta">
+        <a class="btn btn--primary" href="contact.html">Contact</a>
+        <button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+  <div class="drawer">
+    <a data-nav="index.html" href="index.html">Home</a>
+    <a data-nav="about.html" href="about.html">About</a>
+    <a data-nav="members.html" href="members.html">Members</a>
+    <a data-nav="project.html" href="project.html">Project</a>
+    <a data-nav="contact.html" href="contact.html">Contact</a>
+  </div>
+
+  <!-- ===== PAGE HEAD ===== -->
+  <header class="page-head">
+    <div class="wrap">
+      <p class="crumb reveal"><a href="index.html">Home</a> / About</p>
+      <h1 class="reveal">About the project</h1>
+      <p class="lead reveal">Who we are, what we were asked to do, and how we did it.</p>
+    </div>
+  </header>
+
+  <!-- ===== WHO WE ARE ===== -->
+  <section class="band band--white">
+    <div class="wrap split">
+      <div class="split--text reveal left">
+        <span class="eyebrow">Who we are</span>
+        <h2 style="margin:1.1rem 0 1rem">Five students,<br>one group.</h2>
+        <div class="prose">
+          <p>We are Group 18 — a team of five taking the <strong>Cloud Computing</strong> course. For this assignment we were asked to build a basic static website using HTML, CSS and JavaScript.</p>
+          <p>Rather than do the bare minimum, we agreed on a clear style, split the work by strengths, and built five pages that introduce our team and our project.</p>
+        </div>
+      </div>
+      <div class="reveal right">
+        <span class="frame tilt"><img src="images/computer.svg" alt="Pixel art computer uploading to the cloud"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== THE BRIEF ===== -->
+  <section class="band band--soft">
+    <div class="wrap split">
+      <div class="reveal left">
+        <span class="frame tilt-r"><img src="images/server.svg" alt="Pixel art server rack"></span>
+      </div>
+      <div class="split--text reveal right">
+        <span class="eyebrow">The brief</span>
+        <h2 style="margin:1.1rem 0 1rem">What we had to include.</h2>
+        <p class="prose" style="margin-bottom:.4rem">The course set out a short checklist. Here's what the site needed — and we covered all of it:</p>
+        <ul class="ticks">
+          <li>Group name and the names of every member</li>
+          <li>The course title and a short project description</li>
+          <li>At least one image and links between pages</li>
+          <li>Home, About and Contact pages, styled with CSS</li>
+          <li>JavaScript for the interactive parts</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ROLES ===== -->
+  <section class="band band--white">
+    <div class="wrap">
+      <div class="section-head t-center reveal">
+        <span class="eyebrow">How we organised</span>
+        <h2>Roles &amp; responsibilities</h2>
+        <p class="lead">Every group needs a structure. This is ours.</p>
+      </div>
+      <div class="roles">
+        <div class="role reveal">
+          <span class="role__k">Group Leader</span>
+          <div><div class="role__name">Shantel Odai-Fio Afoley-Lord</div><p class="role__desc">Sets the direction, keeps everyone aligned and owns the final hand-in.</p></div>
+        </div>
+        <div class="role reveal" data-delay="80">
+          <span class="role__k">Repo Manager</span>
+          <div><div class="role__name">Eldwin Asante Kwame Exom</div><p class="role__desc">Runs the GitHub repository — commits, versions and keeping the code in sync.</p></div>
+        </div>
+        <div class="role reveal" data-delay="160">
+          <span class="role__k">Design &amp; Content</span>
+          <div><div class="role__name">Joel Kwevi Delal · Angelo Agboka Sena · Edward Ngyenu</div><p class="role__desc">Shape the layout, the words, the colour and the small details across every page.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BUILT WITH ===== -->
+  <section class="band band--soft t-center">
+    <div class="wrap">
+      <span class="eyebrow reveal">Built with</span>
+      <h2 class="reveal" style="margin:1.1rem 0 2rem">Three languages, no frameworks.</h2>
+      <div class="trio reveal">
+        <span>HTML</span><span class="plus">+</span><span>CSS</span><span class="plus">+</span><span>JS</span>
+      </div>
+      <p class="lead reveal" style="margin:2rem auto 0">Structure, style and behaviour — each written by hand and kept simple on purpose.</p>
+      <div class="reveal" style="margin-top:2rem">
+        <a class="btn btn--ink btn--lg" href="members.html">Meet the members
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html"><img src="images/badge.svg" alt="Group 18 cloud badge"><span class="brand__name">GROUP 18</span></a>
+          <p>A static group website built with HTML, CSS and JavaScript for our Cloud Computing course.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="members.html">Members</a></li>
+            <li><a href="project.html">Project</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>The Team</h4>
+          <ul>
+            <li>Shantel Odai-Fio Afoley-Lord</li>
+            <li>Eldwin Asante Kwame Exom</li>
+            <li>Joel Kwevi Delal</li>
+            <li>Angelo Agboka Sena</li>
+            <li>Edward Ngyenu</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Course</h4>
+          <ul>
+            <li>Cloud Computing</li>
+            <li>Leader · Shantel Afoley-Lord</li>
+            <li>Repo · Eldwin Asante Kwame Exom</li>
+            <li>HTML · CSS · JavaScript</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; <span id="year">2026</span> <b>GROUP 18</b> · Built with HTML, CSS &amp; JavaScript</span>
+        <span>Cloud Computing · Static website project</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
